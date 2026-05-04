@@ -1,0 +1,17 @@
+backups/
+cache/
+downloads/
+file-history/
+history.jsonl
+ide/
+mcp-needs-auth-cache.json
+paste-cache/
+plans/
+plugins/
+policy-limits.json
+projects/
+session-env/
+sessions/
+shell-snapshots/
+tasks/
+telemetry/
